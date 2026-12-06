@@ -131,7 +131,7 @@
 <tr><td align="left">🌐 Networking</td><td align="left">🤖 Automation</td><td></td></tr>
 </table>
 </td>
-<td align="center" valign="middle"><img src="assets/brain.png" alt="Cerebro" width="260" /></td>
+<td align="center" valign="middle"><img src="brain.png" alt="Cerebro" width="260" /></td>
 </tr>
 </table>
 
@@ -141,8 +141,8 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mi__USUARIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ussuin)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mi__PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
+[![GitHub](https://img.shields.io/badge/GitHub-Ussuin-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ussuin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Emanuel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
 [![Email](https://img.shields.io/badge/emanuelgzzxd%40gmail.com.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuelgzz@gmail.com)
 
 <br>
