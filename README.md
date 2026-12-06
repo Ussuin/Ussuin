@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="terminal-banner-fog.svg" alt="USSUIN banner" width="90%" />
+<img src="terminal-banner-fog.svg" alt="USSUIN banner" width="100%" />
 
 <h1>👋 Hola, soy Emanuel</h1>
 
-<a href="https://github.com/Ussuin">
+<a href="https://github.com/TU_USUARIO">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=Software+Developer;Cybersecurity+Specialist;Linux+Enthusiast;Ethical+Hacking+%7C+Blue+Team+%7C+Red+Team" alt="Typing SVG" />
 </a>
 
@@ -21,6 +21,15 @@
 
 ## 👨‍💻 Sobre mí
 
+<table>
+<tr>
+<td width="32%" align="center" valign="middle">
+
+<img src="assets/sword.png" alt="Espada" width="240" />
+
+</td>
+<td width="68%" valign="top">
+
 Apasionado por el desarrollo de software, la ciberseguridad ofensiva y defensiva, la automatización y la administración de sistemas Linux.
 
 Me especializo en la creación de aplicaciones escalables, automatización de procesos, seguridad informática, análisis de vulnerabilidades, redes y entornos de laboratorio para investigación y pruebas de seguridad.
@@ -33,6 +42,10 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 | 💻 **Desarrollo** | Aplicaciones Backend y Frontend |
 | ☁️ **Cloud & DevOps** | Cloud Computing, DevOps y automatización |
 | 🧪 **Homelab** | Construcción y administración de laboratorios para Blue Team y Red Team |
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -107,6 +120,10 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 
 ## 🎯 Áreas de Interés
 
+<table>
+<tr>
+<td width="68%" valign="top">
+
 | | | |
 |:--|:--|:--|
 | 🛡️ Cybersecurity | 🕵️ Ethical Hacking | 🔐 Secure Software Development |
@@ -114,14 +131,23 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 | ⚙️ DevSecOps | ☁️ Cloud Security | 🐧 Linux Administration |
 | 🌐 Networking | 🤖 Automation | |
 
+</td>
+<td width="32%" align="center" valign="middle">
+
+<img src="assets/brain.png" alt="Cerebro" width="260" />
+
+</td>
+</tr>
+</table>
+
 ---
 
 ## 📫 Contacto
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-MI_PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
-[![Email](https://img.shields.io/badge/emanuelgzzxd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuelgzzxd@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-TU__PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_PERFIL)
+[![Email](https://img.shields.io/badge/Email-tu--correo%40example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@example.com)
 
 <br>
 
