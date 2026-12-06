@@ -120,7 +120,7 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-TU__PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-MI_PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
 [![Email](https://img.shields.io/badge/emanuelgzzxd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuelgzzxd@gmail.com)
 
 <br>
