@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="USSUIN banner" width="850%" />
+<img src="banner.svg" alt="USSUIN banner" width="85%" />
 
 <h1>👋 Hola, soy Emanuel</h1>
 
