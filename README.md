@@ -92,8 +92,9 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 | Threat Detection | Access Control |
 | | Security Auditing |
 
----
 </td> <td width="45%" align="center" valign="middle"> <picture> <source media="(prefers-color-scheme: dark)" srcset="assets/centipede-dark.png"> <img src="assets/centipede-dark.png" alt="Ciempiés" width="320" /> </picture> </td> </tr> </table>
+---
+
 
 ## ☁️ Herramientas y Tecnologías
 
