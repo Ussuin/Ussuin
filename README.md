@@ -23,9 +23,9 @@
 
 <table>
 <tr>
-<td width="32%" align="center" valign="middle">
+<td width="70%" align="center" valign="middle">
 
-<img src="sword.png" alt="Espada" width="900" />
+<img src="sword.png" alt="Espada" width="300" />
 
 </td>
 <td width="68%" valign="top">
