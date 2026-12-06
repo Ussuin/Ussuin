@@ -23,12 +23,12 @@
 
 <table>
 <tr>
-<td width="70%" align="center" valign="middle">
+<td width="80%" align="center" valign="middle">
 
-<img src="sword.png" alt="Espada" width="300" />
+<img src="sword.png" alt="Espada" width="900" />
 
 </td>
-<td width="68%" valign="top">
+<td width="90%" valign="top">
 
 Apasionado por el desarrollo de software, la ciberseguridad ofensiva y defensiva, la automatización y la administración de sistemas Linux.
 
