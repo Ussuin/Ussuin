@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="terminal-banner-kali.svg" alt="USSUIN banner" width="90%" />
+<img src="terminal-banner-fog.svg" alt="USSUIN banner" width="90%" />
 
 <h1>👋 Hola, soy Emanuel</h1>
 
