@@ -43,7 +43,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+<h2 align="center">🛠️ Tech Stack</h2>
 
 <div align="center">
 
@@ -64,7 +64,7 @@
 
 ---
 
-## 🔥 Ciberseguridad
+<h2 align="center">🔥 Ciberseguridad</h2>
 
 ### 🔴 Offensive Security
 
@@ -96,7 +96,7 @@
 
 ---
 
-## ☁️ Herramientas y Tecnologías
+<h2 align="center">☁️ Herramientas y Tecnologías</h2>
 
 | | | | |
 |:-:|:-:|:-:|:-:|
@@ -105,7 +105,7 @@
 
 ---
 
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
 
@@ -120,7 +120,7 @@
 
 ---
 
-## 🎯 Áreas de Interés
+<h2 align="center">🎯 Áreas de Interés</h2>
 
 <table>
 <tr>
@@ -138,7 +138,7 @@
 
 ---
 
-## 📫 Contacto
+<h2 align="center">📫 Contacto</h2>
 
 <div align="center">
 
