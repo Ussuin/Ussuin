@@ -1,6 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hola,%20soy%20Emanuel&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Cybersecurity%20Specialist%20%7C%20Linux%20Enthusiast&descSize=16&descAlignY=58" alt="header" />
+<img src="assets/banner.svg" alt="USSUIN banner" width="100%" />
+
+<h1>👋 Hola, soy Emanuel</h1>
+
+<a href="https://github.com/TU_USUARIO">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=Software+Developer;Cybersecurity+Specialist;Linux+Enthusiast;Ethical+Hacking+%7C+Blue+Team+%7C+Red+Team" alt="Typing SVG" />
+</a>
+
+<br><br>
 
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Ethical%20Hacking-d73a49?style=for-the-badge&logo=hackthebox&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-Arch%20%7C%20Debian%20%7C%20Ubuntu-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -112,9 +120,8 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-TU__USUARIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TU_USUARIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-TU__PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_PERFIL)
-[![Email](https://img.shields.io/badge/Email-tu--correo%40example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-TU__PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
+[![Email](https://img.shields.io/badge/Email-tu--correo%40example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuelgzzxd@gmail.com)
 
 <br>
 
