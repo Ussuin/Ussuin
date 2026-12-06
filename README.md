@@ -4,7 +4,7 @@
 
 <h1>👋 Hola, soy Emanuel</h1>
 
-<a href="https://github.com/TU_USUARIO">
+<a href="https://github.com/Ussuin">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=Software+Developer;Cybersecurity+Specialist;Linux+Enthusiast;Ethical+Hacking+%7C+Blue+Team+%7C+Red+Team" alt="Typing SVG" />
 </a>
 
