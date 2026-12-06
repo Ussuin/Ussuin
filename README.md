@@ -23,26 +23,19 @@
 
 <table>
 <tr>
-<td width="35" align="center" valign="middle">
-
-<img src="godslayer.png" alt="Espada" width="5000" />
-
-</td>
-<td width="90%" valign="top">
-
-Apasionado por el desarrollo de software, la ciberseguridad ofensiva y defensiva, la automatización y la administración de sistemas Linux.
-
-Me especializo en la creación de aplicaciones escalables, automatización de procesos, seguridad informática, análisis de vulnerabilidades, redes y entornos de laboratorio para investigación y pruebas de seguridad.
-
-| Área | Enfoque |
-|:-----|:--------|
-| 🛡️ **Ciberseguridad** | Ethical Hacking, Pentesting Web, análisis de vulnerabilidades y hardening |
-| 🐧 **Linux** | Administración y uso avanzado de Linux |
-| 🌐 **Redes** | Conocimientos sólidos en redes y seguridad de redes |
-| 💻 **Desarrollo** | Aplicaciones Backend y Frontend |
-| ☁️ **Cloud & DevOps** | Cloud Computing, DevOps y automatización |
-| 🧪 **Homelab** | Construcción y administración de laboratorios para Blue Team y Red Team |
-
+<td width="32%" align="center" valign="middle"><img src="godslayer.png" alt="Espada" width="240" /></td>
+<td width="68%" valign="top">
+<p>Apasionado por el desarrollo de software, la ciberseguridad ofensiva y defensiva, la automatización y la administración de sistemas Linux.</p>
+<p>Me especializo en la creación de aplicaciones escalables, automatización de procesos, seguridad informática, análisis de vulnerabilidades, redes y entornos de laboratorio para investigación y pruebas de seguridad.</p>
+<table>
+<tr><th align="left">Área</th><th align="left">Enfoque</th></tr>
+<tr><td align="left">🛡️ <b>Ciberseguridad</b></td><td align="left">Ethical Hacking, Pentesting Web, análisis de vulnerabilidades y hardening</td></tr>
+<tr><td align="left">🐧 <b>Linux</b></td><td align="left">Administración y uso avanzado de Linux</td></tr>
+<tr><td align="left">🌐 <b>Redes</b></td><td align="left">Conocimientos sólidos en redes y seguridad de redes</td></tr>
+<tr><td align="left">💻 <b>Desarrollo</b></td><td align="left">Aplicaciones Backend y Frontend</td></tr>
+<tr><td align="left">☁️ <b>Cloud &amp; DevOps</b></td><td align="left">Cloud Computing, DevOps y automatización</td></tr>
+<tr><td align="left">🧪 <b>Homelab</b></td><td align="left">Construcción y administración de laboratorios para Blue Team y Red Team</td></tr>
+</table>
 </td>
 </tr>
 </table>
@@ -84,17 +77,23 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 
 ### 🔵 Defensive Security
 
-| Monitoreo & Respuesta | Análisis & Protección |
-|:----------------------|:----------------------|
-| Security Monitoring | Malware Analysis Fundamentals |
-| Log Analysis | Hardening |
-| Incident Response | SIEM Fundamentals |
-| Threat Detection | Access Control |
-| | Security Auditing |
+<table>
+<tr>
+<td valign="top">
+<table>
+<tr><th align="left">Monitoreo &amp; Respuesta</th><th align="left">Análisis &amp; Protección</th></tr>
+<tr><td align="left">Security Monitoring</td><td align="left">Malware Analysis Fundamentals</td></tr>
+<tr><td align="left">Log Analysis</td><td align="left">Hardening</td></tr>
+<tr><td align="left">Incident Response</td><td align="left">SIEM Fundamentals</td></tr>
+<tr><td align="left">Threat Detection</td><td align="left">Access Control</td></tr>
+<tr><td></td><td align="left">Security Auditing</td></tr>
+</table>
+</td>
+<td align="center" valign="middle"><img src="centipede.png" alt="Ciempiés" width="340" /></td>
+</tr>
+</table>
 
-</td> <td width="45%" align="center" valign="middle"> <picture> <source media="(prefers-color-scheme: dark)" srcset="centipede-dark.png"> <img src="assets/centipede-dark.png" alt="Ciempiés" width="320" /> </picture> </td> </tr> </table>
 ---
-
 
 ## ☁️ Herramientas y Tecnologías
 
@@ -124,21 +123,15 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 
 <table>
 <tr>
-<td width="68%" valign="top">
-
-| | | |
-|:--|:--|:--|
-| 🛡️ Cybersecurity | 🕵️ Ethical Hacking | 🔐 Secure Software Development |
-| 🔴 Red Team | 🔵 Blue Team | 🎯 Threat Hunting |
-| ⚙️ DevSecOps | ☁️ Cloud Security | 🐧 Linux Administration |
-| 🌐 Networking | 🤖 Automation | |
-
+<td valign="top">
+<table>
+<tr><td align="left">🛡️ Cybersecurity</td><td align="left">🕵️ Ethical Hacking</td><td align="left">🔐 Secure Software Development</td></tr>
+<tr><td align="left">🔴 Red Team</td><td align="left">🔵 Blue Team</td><td align="left">🎯 Threat Hunting</td></tr>
+<tr><td align="left">⚙️ DevSecOps</td><td align="left">☁️ Cloud Security</td><td align="left">🐧 Linux Administration</td></tr>
+<tr><td align="left">🌐 Networking</td><td align="left">🤖 Automation</td><td></td></tr>
+</table>
 </td>
-<td width="32%" align="center" valign="middle">
-
-<img src="assets/brain.png" alt="Cerebro" width="260" />
-
-</td>
+<td align="center" valign="middle"><img src="assets/brain.png" alt="Cerebro" width="260" /></td>
 </tr>
 </table>
 
@@ -148,8 +141,9 @@ Me especializo en la creación de aplicaciones escalables, automatización de pr
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-MI_PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
-[![Email](https://img.shields.io/badge/Email-tu--correo%40example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuelgzzxd@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mi__USUARIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ussuin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mi__PERFIL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
+[![Email](https://img.shields.io/badge/emanuelgzzxd%40gmail.com.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuelgzz@gmail.com)
 
 <br>
 
