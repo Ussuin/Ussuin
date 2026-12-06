@@ -19,7 +19,7 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+<h2 align="center">👨‍💻 Sobre mí</h2>
 
 <table> 
 <tr> 
