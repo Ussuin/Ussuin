@@ -89,7 +89,7 @@
 <tr><td></td><td align="left">Security Auditing</td></tr>
 </table>
 </td>
-<td align="center" valign="middle"><img src="centipede.png" alt="Ciempiés" width="340" /></td>
+<td align="center" valign="middle"><img src="centipede-dark.png" alt="Ciempiés" width="340" /></td>
 </tr>
 </table>
 
