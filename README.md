@@ -90,7 +90,7 @@
 <tr><td></td><td align="left">Security Auditing</td></tr>
 </table>
 </td>
-<td align="center" valign="middle"><img src="matrix-rain.svg" alt="cmatrix" width="340" /></td>
+<td align="center" valign="middle"><img src="matrix-rain-invertido.svg" alt="cmatrix" width="340" /></td>
 </tr>
 </table>
 
