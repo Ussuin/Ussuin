@@ -36,6 +36,7 @@
 <tr><td align="left">☁️ <b>Cloud &amp; DevOps</b></td><td align="left">Cloud Computing, DevOps y automatización</td></tr>
 <tr><td align="left">🧪 <b>Homelab</b></td><td align="left">Construcción y administración de laboratorios para Blue Team y Red Team</td></tr>
 </table>
+<p align="center"><img src="kaneki.gif" alt="GIF" width="100%" /></p>
 </td>
 </tr>
 </table>
