@@ -23,7 +23,7 @@
 
 <table> 
 <tr> 
-  <td width="20%" align="center" valign="middle"><img src="godslayer.png" alt="Espada" width="150" height="390" /></td>
+  <td width="20%" align="center" valign="middle"><img src="godslayer.png" alt="Espada" width="150" height="250" /></td>
   <td width="80%" valign="top">
 <p>Apasionado por el desarrollo de software, la ciberseguridad ofensiva y defensiva, la automatización y la administración de sistemas Linux.</p>
 <p>Me especializo en la creación de aplicaciones escalables, automatización de procesos, seguridad informática, análisis de vulnerabilidades, redes y entornos de laboratorio para investigación y pruebas de seguridad.</p>
