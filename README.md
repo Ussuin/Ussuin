@@ -132,7 +132,7 @@
 <tr><td align="left">🌐 Networking</td><td align="left">🤖 Automation</td><td></td></tr>
 </table>
 </td>
-<td align="center" valign="middle"><img src="brain.png" alt="Cerebro" width="260" /></td>
+<td align="center" valign="middle"><img src="arima.png" alt="arima" width="260" /></td>
 </tr>
 </table>
 
