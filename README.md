@@ -143,7 +143,7 @@
 <tr><td align="left">🌐 Networking</td><td align="left">🤖 Automation</td><td></td></tr>
 </table>
 </td>
-<td align="center" valign="middle"><img src="arima.png" alt="arima" width="300" /></td>
+<td align="center" valign="middle"><img src="arima.png" alt="arima" width="500" /></td>
 </tr>
 </table>
 
