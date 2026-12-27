@@ -149,13 +149,7 @@
 
 ---
 
-<h2 align="center">📫 Contacto</h2>
 
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ussuin-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ussuin)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Emanuel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rui-gonzalez-ramos-7b3894380/)
-[![Email](https://img.shields.io/badge/emanuelgzzxd%40gmail.com.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuelgzz@gmail.com)
 
 <br>
 
